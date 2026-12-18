@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "cyberpunk-pcb-card.kicad_pro",
+    "filename": "cutesy-pcb-card.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -656,8 +656,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "cyberpunk-pcb-card.kicad_sch",
-        "name": "Root",
+        "filename": "cutesy-pcb-card.kicad_sch",
+        "name": "cutesy-pcb-card",
         "uuid": "79a2c231-cdd6-4be0-a894-58e5e1d95727"
       }
     ],
