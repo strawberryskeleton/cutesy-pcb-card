@@ -5,20 +5,20 @@ I made this cat themed inspired from the sample projects from the guide.
 I designed the layout myself in Canva, and got the assets from Pinterest (credited below).
 
 ## Schematic
-![schem][./screenshots/schem.png]
+![schem](./screenshots/schem.png)
 
 ## PCB Layout
-![pcb components only][./screenshots/pcb-comp-only.png]
+![pcb components only](./screenshots/pcb-comp-only.png)
 
-![pcb all][./screenshots/pcb-all.png]
+![pcb all](./screenshots/pcb-all.png/)
 
 ## 3D View
 
 front
-![3d front][./screenshots/3d-front.png]
+![3d front](./screenshots/3d-front.png)
 
 back
-![3d back][./screenshots/3d-back.png]
+![3d back](./screenshots/3d-back.png)
 
 
 # BOM
